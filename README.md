@@ -45,6 +45,7 @@ Full numbers are in [`evaluation_results.csv`](evaluation_results.csv).
 - Adding a second 402-page document did not change the NCC results.
 - On the Constitution questions, vector search alone already did well, and the reranker gave the best top-1.
 
+
 ## Limitations
 - **Small test sets** (11 and 7 questions). One miss moves a score by 9 to 14 points, so treat the numbers as indicative.
 - **The questions are hand-written** and each has a distinctive keyword, so the test is easier than real user questions. One candidate Constitution question was dropped because its keyword also appeared in the NCC handbook.
@@ -61,5 +62,4 @@ Python, LangChain, PyPDF, ChromaDB, Sentence-Transformers (`BAAI/bge-small-en-v1
 3. Upload the NCC handbook when asked, then the Constitution of India PDF.
 4. The last cells show the results table and launch a Gradio app with a question box, a document dropdown and a method selector.
 
-## Possible next step
-Add an LLM answer step that writes an answer only from the retrieved passages, cites the source and page, and checks that every citation was actually retrieved.
+
