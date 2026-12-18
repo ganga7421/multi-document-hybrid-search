@@ -45,11 +45,6 @@ Full numbers are in [`evaluation_results.csv`](evaluation_results.csv).
 - Adding a second 402-page document did not change the NCC results.
 - On the Constitution questions, vector search alone already did well, and the reranker gave the best top-1.
 
-## Screenshots
-| NCC question | Constitution question |
-|---|---|
-| ![NCC query](screenshots/ncc-query.png) | ![Constitution query](screenshots/constitution-query.png) |
-
 ## Limitations
 - **Small test sets** (11 and 7 questions). One miss moves a score by 9 to 14 points, so treat the numbers as indicative.
 - **The questions are hand-written** and each has a distinctive keyword, so the test is easier than real user questions. One candidate Constitution question was dropped because its keyword also appeared in the NCC handbook.
