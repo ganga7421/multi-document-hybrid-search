@@ -1,0 +1,10 @@
+stage,method,test_set,questions,hit_rate_at_4,top1_accuracy
+A: PDF 1 only,Vector only,PDF 1 questions,11,0.64,0.55
+A: PDF 1 only,Hybrid (vector + BM25),PDF 1 questions,11,1.0,0.55
+A: PDF 1 only,Hybrid + reranker,PDF 1 questions,11,1.0,0.91
+B: PDF 1 + PDF 2,Vector only,PDF 1 questions,11,0.64,0.55
+B: PDF 1 + PDF 2,Hybrid (vector + BM25),PDF 1 questions,11,1.0,0.55
+B: PDF 1 + PDF 2,Hybrid + reranker,PDF 1 questions,11,1.0,0.91
+B: PDF 1 + PDF 2,Vector only,PDF 2 questions,7,1.0,0.86
+B: PDF 1 + PDF 2,Hybrid (vector + BM25),PDF 2 questions,7,1.0,0.86
+B: PDF 1 + PDF 2,Hybrid + reranker,PDF 2 questions,7,1.0,1.0
